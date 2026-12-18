@@ -300,7 +300,7 @@ app.get('/firmar/:token', (req, res) => {
 <canvas id="pad"></canvas>
 <p><button type="button" class="btn sec small" id="clr">Borrar y volver a firmar</button></p>
 <label class="consent"><input type="checkbox" id="ok"><span>Leí el documento y acepto firmarlo electrónicamente. Entiendo que quedan registrados mi firma, fecha, hora, dirección IP y dispositivo.</span></label>
-<button class="btn" id="go" style="width:100%" disabled>Revisar mi firma</button></div>
+<button class="btn" id="go" style="width:100%" disabled>Firmar contrato</button></div>
 <div class="card" id="review" style="display:none"><h2>Revisá tu firma</h2>
 <p class="mut">Así va a quedar tu firma. Si no te gusta, podés rehacerla.</p>
 <img id="prev" alt="Tu firma" style="width:100%;max-height:220px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:#fff">
